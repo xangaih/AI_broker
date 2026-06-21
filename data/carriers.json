@@ -1,0 +1,103 @@
+[
+  {
+    "carrierId": "CARR-101",
+    "companyName": "Pacific Coast Freight LLC",
+    "mcNumber": "MC-889231",
+    "fmcsaVerified": true,
+    "equipmentType": "dry_van",
+    "truckCount": 12,
+    "currentLocationCity": "Tacoma",
+    "currentLocationState": "WA",
+    "preferredLanes": [
+      { "origin": "WA", "destination": "CA" },
+      { "origin": "OR", "destination": "CA" },
+      { "origin": "WA", "destination": "AZ" }
+    ],
+    "ratePerMilUSD": 2.85,
+    "fuelSurchargePerMileUSD": 0.18,
+    "onTimeDeliveryPct": 96,
+    "avgDetentionHours": 0.8,
+    "availableFrom": "2025-07-10",
+    "notes": "Reliable team — prefer loads with dock unload, no hand-bomb"
+  },
+  {
+    "carrierId": "CARR-102",
+    "companyName": "Desert Wind Transport",
+    "mcNumber": "MC-774412",
+    "fmcsaVerified": true,
+    "equipmentType": "reefer",
+    "truckCount": 6,
+    "currentLocationCity": "Portland",
+    "currentLocationState": "OR",
+    "preferredLanes": [
+      { "origin": "OR", "destination": "AZ" },
+      { "origin": "OR", "destination": "NV" },
+      { "origin": "WA", "destination": "AZ" }
+    ],
+    "ratePerMilUSD": 3.10,
+    "fuelSurchargePerMileUSD": 0.22,
+    "onTimeDeliveryPct": 94,
+    "avgDetentionHours": 1.2,
+    "availableFrom": "2025-07-11",
+    "notes": "Specializes in produce and temp-controlled. Prefers 2+ day loads."
+  },
+  {
+    "carrierId": "CARR-103",
+    "companyName": "Highline Haulers Inc",
+    "mcNumber": "MC-661045",
+    "fmcsaVerified": true,
+    "equipmentType": "dry_van",
+    "truckCount": 8,
+    "currentLocationCity": "Bellevue",
+    "currentLocationState": "WA",
+    "preferredLanes": [
+      { "origin": "WA", "destination": "CA" },
+      { "origin": "WA", "destination": "NV" }
+    ],
+    "ratePerMilUSD": 2.95,
+    "fuelSurchargePerMileUSD": 0.20,
+    "onTimeDeliveryPct": 91,
+    "avgDetentionHours": 1.5,
+    "availableFrom": "2025-07-10",
+    "notes": "Good capacity — slightly slower on detention resolution"
+  },
+  {
+    "carrierId": "CARR-104",
+    "companyName": "Blue Ridge Flatbed Co",
+    "mcNumber": "MC-512887",
+    "fmcsaVerified": true,
+    "equipmentType": "flatbed",
+    "truckCount": 4,
+    "currentLocationCity": "Spokane",
+    "currentLocationState": "WA",
+    "preferredLanes": [
+      { "origin": "WA", "destination": "CA" },
+      { "origin": "WA", "destination": "OR" }
+    ],
+    "ratePerMilUSD": 3.20,
+    "fuelSurchargePerMileUSD": 0.24,
+    "onTimeDeliveryPct": 97,
+    "avgDetentionHours": 0.6,
+    "availableFrom": "2025-07-12",
+    "notes": "Flatbed specialists with tarping equipment. Excellent for lumber and steel loads."
+  },
+  {
+    "carrierId": "CARR-105",
+    "companyName": "Evergreen Logistics",
+    "mcNumber": "MC-398801",
+    "fmcsaVerified": false,
+    "equipmentType": "dry_van",
+    "truckCount": 3,
+    "currentLocationCity": "Olympia",
+    "currentLocationState": "WA",
+    "preferredLanes": [
+      { "origin": "WA", "destination": "CA" }
+    ],
+    "ratePerMilUSD": 2.60,
+    "fuelSurchargePerMileUSD": 0.15,
+    "onTimeDeliveryPct": 88,
+    "avgDetentionHours": 2.1,
+    "availableFrom": "2025-07-10",
+    "notes": "Not FMCSA verified — do not use until compliance resolved"
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "brokerName": "Cascade Freight Brokerage",
+  "targetMarginPct": 12,
+  "minimumMarginPct": 8,
+  "preferredLanes": ["WA→CA", "OR→CA", "WA→AZ", "OR→AZ"],
+  "blacklistedCarriers": [],
+  "goals": [
+    "Cover all loads before pickup date",
+    "Maintain at least 12% margin on every load",
+    "Prefer carriers with >93% on-time rating",
+    "Flag any carrier not FMCSA verified"
+  ],
+  "outreachTone": "direct and professional — brokers talk to carriers daily, no fluff"
+}
